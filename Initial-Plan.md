@@ -48,11 +48,15 @@ This is when the bot initialises a message in a public Channel.
 ### Comment
 Each time a Set is confirmed resolved, the bot should post a comment on the latest Round Started post with the result.
 
+# Tech
+Seed will be a node web app using the express framework.
+
 # Outstanding Questions
 * How to store data for the bot?
 * Do I need to host it?
 * How to test with Multiple Slack Users?
 * How to generate draw?
 * Best way to display draw?
-
+* How to release the bot to slack?
+* What framework to use within NPM?
 
